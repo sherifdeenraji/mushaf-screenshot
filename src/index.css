@@ -1,0 +1,364 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'KFGQPC Nastaleeq';
+  src: url('./assets/fonts/KFGQPC Nastaleeq - WOFF2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Surah Header';
+  src: url('./assets/fonts/Surah Header - WOFF2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Surah Name V2';
+  src: url('./assets/fonts/Surah Name V2 - WOFF2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Digital Khatt V1';
+  src: url('./assets/fonts/Digital Khatt V1 - OTF.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Digital Khatt V2';
+  src: url('./assets/fonts/Digital Khatt V2 - OTF.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Indopak Nastaleeq';
+  src: url('./assets/fonts/Indopak Nastaleeq - WOFF2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'QPC V2';
+  src: url('./assets/fonts/QPC V2 (King Fahd Complex for the Printing of the Holy Quran) - WOFF2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'QPC V4 Tajweed';
+  src: url('./assets/fonts/QPC V4 Tajweed - TTF.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Quran Symbols';
+  src: url('./assets/fonts/Quran Symbols - WOFF2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MeQuran';
+  src: url('https://quranfonts.com/fonts/Me Quran Font/me_quran_volt_newmet.ttf') format('truetype');
+  font-display: swap;
+}
+
+@theme {
+  --color-gold: #d4a843;
+  --color-gold-dark: #b8923a;
+  --color-border-light: rgba(0, 0, 0, 0.10);
+  --color-border-medium: rgba(0, 0, 0, 0.18);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+/* ──────────────────────── WORKSPACE UI THEMES ──────────────────────── */
+
+/* Dark Theme (Default) */
+.theme-ui-dark, :root {
+  --ui-bg: #0c0d0e;
+  --ui-panel-bg: #121315;
+  --ui-border: #1e2023;
+  --ui-text: #f3f4f6;
+  --ui-text-muted: #80808a;
+  --ui-input-bg: #18191b;
+  --ui-input-border: #2c2e33;
+  --ui-canvas-bg: #121315;
+  --ui-canvas-grid: #18191b;
+  --ui-scrollbar-thumb: #2a2b2f;
+  --ui-scrollbar-thumb-hover: #3e3f45;
+  --ui-tab-active-bg: #2c2e33;
+}
+
+/* Light Theme */
+.theme-ui-light {
+  --ui-bg: #f9fafb;
+  --ui-panel-bg: #ffffff;
+  --ui-border: #e5e7eb;
+  --ui-text: #111827;
+  --ui-text-muted: #6b7280;
+  --ui-input-bg: #f3f4f6;
+  --ui-input-border: #d1d5db;
+  --ui-canvas-bg: #eaeaea;
+  --ui-canvas-grid: #dcdcdc;
+  --ui-scrollbar-thumb: #d1d5db;
+  --ui-scrollbar-thumb-hover: #9ca3af;
+  --ui-tab-active-bg: #e5e7eb;
+}
+
+/* Sepia / Warm Paper Theme */
+.theme-ui-sepia {
+  --ui-bg: #efebd8;
+  --ui-panel-bg: #f7f4e8;
+  --ui-border: #e0d8bf;
+  --ui-text: #4a3c2b;
+  --ui-text-muted: #8a7c68;
+  --ui-input-bg: #eae3ce;
+  --ui-input-border: #d3c7aa;
+  --ui-canvas-bg: #e2dac2;
+  --ui-canvas-grid: #eae3ce;
+  --ui-scrollbar-thumb: #d3c7aa;
+  --ui-scrollbar-thumb-hover: #bdae8c;
+  --ui-tab-active-bg: #eae3ce;
+}
+
+/* Emerald Velvet Theme */
+.theme-ui-emerald {
+  --ui-bg: #0b1a13;
+  --ui-panel-bg: #0e241b;
+  --ui-border: #163628;
+  --ui-text: #ecfdf5;
+  --ui-text-muted: #6ee7b7;
+  --ui-input-bg: #123023;
+  --ui-input-border: #1f503a;
+  --ui-canvas-bg: #0a1811;
+  --ui-canvas-grid: #123023;
+  --ui-scrollbar-thumb: #1f503a;
+  --ui-scrollbar-thumb-hover: #2d7554;
+  --ui-tab-active-bg: #1f503a;
+}
+
+/* Midnight Royal Theme */
+.theme-ui-midnight {
+  --ui-bg: #070d1e;
+  --ui-panel-bg: #0a142c;
+  --ui-border: #15274d;
+  --ui-text: #f0f4ff;
+  --ui-text-muted: #93c5fd;
+  --ui-input-bg: #0e1e3f;
+  --ui-input-border: #1d3ca1;
+  --ui-canvas-bg: #050a18;
+  --ui-canvas-grid: #0e1e3f;
+  --ui-scrollbar-thumb: #1d3ca1;
+  --ui-scrollbar-thumb-hover: #2d55e0;
+  --ui-tab-active-bg: #1d3ca1;
+}
+
+/* Custom Base mapped to variables */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--ui-bg);
+  color: var(--ui-text);
+  overflow: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Apply variables to layout panels */
+aside {
+  background-color: var(--ui-panel-bg) !important;
+  border-color: var(--ui-border) !important;
+  color: var(--ui-text) !important;
+}
+
+.border-b, .border-t, .border-l, .border-r {
+  border-color: var(--ui-border) !important;
+}
+
+/* Custom visibility toggles and interactive cards background */
+.bg-\[\#18191b\] {
+  background-color: var(--ui-input-bg) !important;
+}
+
+.border-\[\#2c2e33\] {
+  border-color: var(--ui-input-border) !important;
+}
+
+.bg-\[\#0c0d0f\] {
+  background-color: var(--ui-bg) !important;
+}
+
+.bg-\[\#0c0d0e\] {
+  background-color: var(--ui-bg) !important;
+}
+
+.bg-\[\#121315\]\/80 {
+  background-color: var(--ui-panel-bg) !important;
+}
+
+.hover\:bg-\[\#1e2023\]:hover {
+  background-color: var(--ui-input-bg) !important;
+}
+
+.text-muted-foreground {
+  color: var(--ui-text-muted) !important;
+}
+
+[data-state="active"] {
+  background-color: var(--ui-tab-active-bg) !important;
+  color: var(--ui-text) !important;
+}
+
+/* Scrollbars styling for a dynamic theme-matching look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ui-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ui-scrollbar-thumb);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ui-scrollbar-thumb-hover);
+}
+
+/* Workspace Checkerboard background mapped to variables */
+.checkerboard {
+  background-color: var(--ui-canvas-bg) !important;
+  background-image: 
+    linear-gradient(45deg, var(--ui-canvas-grid) 25%, transparent 25%), 
+    linear-gradient(-45deg, var(--ui-canvas-grid) 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, var(--ui-canvas-grid) 75%), 
+    linear-gradient(-45deg, transparent 75%, var(--ui-canvas-grid) 75%) !important;
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+/* Card Borders */
+.border-mushaf::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1.5px solid currentColor;
+  opacity: 0.22;
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 2px;
+}
+
+.border-mushaf::after {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  border: 0.6px solid currentColor;
+  opacity: 0.14;
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 1px;
+}
+
+.border-double::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 3px double currentColor;
+  opacity: 0.26;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.border-ornate::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid currentColor;
+  opacity: 0.26;
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 4px;
+}
+
+.border-ornate::after {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  border: 0.5px dashed currentColor;
+  opacity: 0.16;
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 2px;
+}
+
+/* Themes */
+.t-parchment { background-color: #F5EDD6; color: #18100A; }
+.t-midnight  { background-color: #080C18; color: #EDE5D0; }
+.t-ivory     { background-color: #FAF7EF; color: #20140A; }
+.t-forest    { background-color: #171F15; color: #E2EBD8; }
+.t-obsidian  { background-color: #0D0D0F; color: #D6D0C4; }
+.t-rose      { background-color: #22101A; color: #F0DDE2; }
+.t-slate     { background-color: #141825; color: #D8E0EE; }
+.t-sand      { background-color: #E8D9B8; color: #1C1200; }
+.t-sage      { background-color: #1C2419; color: #DCE8D0; }
+.t-cream     { background-color: #FFFDF5; color: #1A1000; }
+.t-royal-gold { background-color: #09122c; color: #ede5d0; }
+.t-emerald-gold { background-color: #092215; color: #ede5d0; }
+
+/* Word Custom Highlighting styles */
+.word {
+  cursor: pointer;
+  border-radius: 3px;
+  padding: 0 1px;
+  transition: all 0.15s;
+  display: inline;
+}
+
+.word:hover {
+  background-color: rgba(212, 168, 75, 0.2);
+}
+
+.word.bold-w {
+  font-weight: bold;
+}
+
+.word.selected {
+  outline: 2px solid rgba(212, 168, 67, 0.85);
+  outline-offset: 2px;
+}
+
+.word.hl-gold {
+  background-color: rgba(212, 168, 67, 0.45) !important;
+  border-radius: 3px;
+}
+
+.word.hl-green {
+  background-color: rgba(60, 140, 50, 0.4) !important;
+  border-radius: 3px;
+}
+
+.word.hl-blue {
+  background-color: rgba(40, 100, 190, 0.35) !important;
+  border-radius: 3px;
+}
+
+.word.hl-rose {
+  background-color: rgba(190, 60, 80, 0.35) !important;
+  border-radius: 3px;
+}
